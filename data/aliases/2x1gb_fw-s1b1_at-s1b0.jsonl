@@ -1,0 +1,89 @@
+{"event": "ram_probed", "dimms": ["1gb", "1gb"], "installed_bytes": 2147483648, "max_address": "0xffffffff", "fw_swizzle": 1, "fw_bankswap": 1, "fw_bank_addr_map": "0x00000055", "fw_bank_addr_map_source": "backfill", "at_swizzle": 1, "at_bankswap": 0}
+{"event": "connect"}
+{"event": "probe", "target": "7507d08c", "alias": "3507168c", "magic": "74c46af3", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2b41cc88", "alias": "6b418e88", "magic": "6b867274", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "343ffae8", "alias": "743f5fe8", "magic": "520afbdf", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "45c76a7c", "alias": "45c74b7c", "magic": "412f205c", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "34e6490c", "alias": "74e62a0c", "magic": "1dbe4d70", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "0aaf0280", "alias": "0aaf4080", "magic": "296a83d8", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "4ef81248", "alias": "0ef85048", "magic": "6bddd676", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2f95d9e0", "alias": "6f953ee0", "magic": "37c815e3", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "3708838c", "alias": "3708648c", "magic": "56567aef", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7b41ca78", "alias": "7b414e78", "magic": "5d73f9a6", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "523c5c50", "alias": "523c9a50", "magic": "3befeae8", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "361e344c", "alias": "361e914c", "magic": "6d5fcc6e", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7e4ebb94", "alias": "7e4e7d94", "magic": "5dc3641a", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2362253c", "alias": "2362a13c", "magic": "564b4cc1", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "ssh_error"}
+{"event": "reboot"}
+{"event": "power_cycle"}
+{"event": "connect"}
+{"event": "probe", "target": "77b04318", "alias": "37b06218", "magic": "0b40ba40", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "5df5d71c", "alias": "1df5f61c", "magic": "2a39f871", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "607b9cf0", "alias": "607b9cf0", "magic": "5446e911", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "41fde494", "alias": "01fd8794", "magic": "583f878e", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "73b2d8c8", "alias": "73b21ec8", "magic": "394ab406", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "53e726a0", "alias": "13e7c1a0", "magic": "448897e2", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "49b13164", "alias": "09b13164", "magic": "4fef0b4b", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "03b6e81c", "alias": "43b60f1c", "magic": "60503175", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "05588f88", "alias": "4558ec88", "magic": "08b0f8f7", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "0cb7b588", "alias": "0cb7b588", "magic": "22fd5c93", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "04715c50", "alias": "44719a50", "magic": "72577031", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "6d547458", "alias": "2d549358", "magic": "5f3d5a94", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "18b78f58", "alias": "58b7ec58", "magic": "18db7d80", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "18022e30", "alias": "5802c930", "magic": "5503a15f", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7bd023c8", "alias": "3bd061c8", "magic": "3d69634a", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "5d12ba58", "alias": "5d125d58", "magic": "5af37d67", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "4fe25244", "alias": "0fe25244", "magic": "23970fa3", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "5d8854d4", "alias": "1d8892d4", "magic": "01bd8a72", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "ssh_error"}
+{"event": "reboot"}
+{"event": "power_cycle"}
+{"event": "connect"}
+{"event": "probe", "target": "737fee98", "alias": "737fcf98", "magic": "5e0d7d05", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "73f24c00", "alias": "73f28a00", "magic": "789158f2", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7e4d8604", "alias": "3e4dc404", "magic": "19b3ec35", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2e5e6c50", "alias": "6e5e8b50", "magic": "08cb377f", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "1508ff44", "alias": "5508ff44", "magic": "3189cdb0", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7f84d928", "alias": null, "magic": "58a2cccb", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "13f8e3dc", "alias": "13f867dc", "magic": "1edd7a66", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "4ca27db4", "alias": "4ca2bbb4", "magic": "53be8ae4", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "0cbe76ac", "alias": "0cbed3ac", "magic": "5673dad9", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "6c40c63c", "alias": "2c40c63c", "magic": "0f7586e4", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "04b510cc", "alias": "04b510cc", "magic": "0b5cf013", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "0efc2cac", "alias": "4efc89ac", "magic": "7f202c9d", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2ca70d2c", "alias": "6ca7a82c", "magic": "7d4a3491", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "69339334", "alias": "29337434", "magic": "4302f7ac", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "74565e0c", "alias": "7456da0c", "magic": "431773fa", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "10ba078c", "alias": "10bae08c", "magic": "5c8effc3", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "223bd288", "alias": "223b5688", "magic": "3f0c4577", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "728807f4", "alias": "3288e0f4", "magic": "7b600548", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "4bf827a0", "alias": "0bf8e1a0", "magic": "6efb440f", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "528f9224", "alias": "128f5424", "magic": "7659c048", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "218b9fc8", "alias": "618bfcc8", "magic": "7b556a7b", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "269e3ad0", "alias": "669e59d0", "magic": "25515ec9", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "4aa427e0", "alias": "0aa4e1e0", "magic": "7b961982", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "4d6fb780", "alias": "0d6ff580", "magic": "2ecbb0d6", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "606edc64", "alias": "606e9e64", "magic": "624971b4", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "6aa3886c", "alias": "6aa30c6c", "magic": "348c1a28", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "607c5ca4", "alias": "607c9aa4", "magic": "5ccb11ff", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "07416df8", "alias": "4741abf8", "magic": "6a398479", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2a06360c", "alias": "2a06d10c", "magic": "762d9ccb", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "15f09aac", "alias": "55f05cac", "magic": "6bf7a148", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "54987ee0", "alias": "5498dbe0", "magic": "69a73371", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "5c0d4718", "alias": "1c0de218", "magic": "311a19d7", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "0abbbc08", "alias": "4abb9d08", "magic": "11d58fc0", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "270f7768", "alias": "270ff368", "magic": "213f5921", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "24ea1158", "alias": "24ea3058", "magic": "665b8d2d", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "3daa062c", "alias": "3daac02c", "magic": "0769aeda", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "06a8c07c", "alias": "06a8067c", "magic": "13f99d92", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "0357afe8", "alias": "4357ede8", "magic": "554267fc", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "6e2b19fc", "alias": "6e2b38fc", "magic": "07acf764", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "06b2d160", "alias": "06b23660", "magic": "0e841994", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "108937b4", "alias": "1089f1b4", "magic": "5069d751", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "1bfe3a2c", "alias": "5bfe592c", "magic": "17f083ae", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "1f6e24c0", "alias": "1f6e81c0", "magic": "1a2eae9d", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "718c4840", "alias": "718c0a40", "magic": "33dd9051", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7faf2a34", "alias": null, "magic": "6604b7d4", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "2e53d36c", "alias": "2e53766c", "magic": "1a7283f0", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}
+{"event": "probe", "target": "7ac17ff0", "alias": "7ac1fbf0", "magic": "20f6bf39", "retries": 0, "at_swizzle": 1, "at_bankswap": 0}

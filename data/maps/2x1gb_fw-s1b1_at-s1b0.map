@@ -1,0 +1,44 @@
+# spaghettify alias map (saved by analysis/unspaghettify.py)
+version 2
+bits 34
+fw_swizzle 1
+at_swizzle 1
+fw_bankswap 1
+# fw_bank_addr_map source: backfill
+fw_bank_addr_map 0x00000055
+at_bankswap 0
+mmio_hole_start 0x100000000
+solution 0 0
+solution 1 1
+solution 2 2
+solution 3 3
+solution 4 4
+solution 5 5
+solution 6 6
+solution 7 7
+solution 8 13
+solution 9 14
+solution 10 15
+solution 11 11
+solution 12 12
+solution 13 8
+solution 14 9
+solution 15 10
+solution 16 16
+solution 17 17
+solution 18 18
+solution 19 19
+solution 20 20
+solution 21 21
+solution 22 22
+solution 23 23
+solution 24 24
+solution 25 25
+solution 26 26
+solution 27 27
+solution 28 28
+solution 29 29
+solution 30 11
+solution 31 31
+solution 32 32
+solution 33 33
