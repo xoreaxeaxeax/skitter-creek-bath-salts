@@ -9,12 +9,12 @@ Usually.
 
 ![Unspaghettifying DRAM](examples/unspaghettify.gif)
 
-Poke the DRAM controller and an address can be made to land wherever you
-want in memory. `skitter-creek-bath-salts` reaches into the deepest level of
-the memory hierarchy and rewires the physical DRAM address translations,
-to scramble platform memory and release its most guarded secrets — the
-specialized carveouts invisible even to the kernel. When the translations
-break, the walls built on them collapse, and we unlock *everything*.
+Poke the DRAM controller and an address can be made to land wherever you want in
+memory. `skitter-creek-bath-salts` modifies the bottom layers of the memory
+hierarchy to rewire the physical DRAM address translations. This scrambles
+platform memory, exposing protected regions of DRAM — carveouts invisible even
+to the kernel. When the address translations break, so do the security
+primitives built on them, and we unlock *everything*.
 
 ---
 
@@ -146,15 +146,12 @@ xor dword [0xf80c2094], 0x00400000
 
 That's the exploit. All of it.
 
-One bit-flip in the DRAM controller rewires the entire foundation of the `*p`
-pipeline, and the data that was at `&x` is now somewhere else mid-flight.
-Suddenly `&x != &x`. Every elaborate mechanism the CPU and firmware and
-uncore and chipset have meticulously used to wall off all the most protected
-regions of memory all sit *above* the memory controller, and are entirely
-oblivious to anything that happens beneath it. All the existing memory fences
-guard physical addresses, not DRAM coordinates, and if you rearrange the
-DRAM coordinates, all the CPU and data fabric barriers above them are entirely
-unaware.
+One bit-flip in the DRAM controller rewires the bottom of the `*p` pipeline, and
+the data that was at `&x` is now somewhere else mid-flight. Suddenly `&x != &x`.
+Every mechanism the CPU, firmware, uncore, and chipset use to wall off protected
+memory sits above the memory controller, and none of it sees what happens below.
+The fences guard physical addresses, not DRAM coordinates; rearrange the
+coordinates and the barriers above never notice.
 
 But rewiring DRAM is easy. The bit above is the bank-swizzle-mode in the DCT,
 and it's just one of dozens that control the address remaps at the final layer —
@@ -166,8 +163,8 @@ The trick: be fast, and *don't touch DRAM*. Disable the APs, prime the
 TLBs, warm the cache, disable interrupts, flush the target, serialize memory
 accesses, and hope the CPU prefetched the upcoming instructions. Then rewire
 the MCT/DCT to spaghettify DRAM, grab some data from the protected region,
-revert the mappings, serialize again, enable interrupts, resume the APs, and
-everything's back to normal, with the rest of the platform entirely unscathed.
+revert the mappings, serialize again, enable interrupts, resume the APs, and the
+platform is back to normal.
 
 ```nasm
 mov eax, [0xf80c2094]          ; prime mmio TLB
@@ -363,27 +360,22 @@ Feeding alias pairs to z3 one at a time lets us watch the SMT solver decipher
 the memory scrambling in real time, as shown in the [opening
 image](#skitter-creek-bath-salts).
 
-The solved transform is a rosetta stone, the key to taking any target address in
-the normal coherent view of memory and reaching the same data in the scrambled
-spaghettified view.  To unlock protected DRAM, pick an address we can't reach —
-PSP private memory, SMRAM, the C6 idle-state — run it through the transform
-solved by z3, and get an alias that will reach the target in the spaghettified
-view, without hitting the elaborate fences, locks, and security checks the
-platform constructed for the coherent view of memory.  Rewire the DCT with `xor
-dword [0xf80c2094], 0x00400000`, read or write the alias, its journey through
-the `*p` pipeline circumvents every fence along the way, switch back to the
-coherent view with a second `xor dword [0xf80c2094], 0x00400000`, and you're
-done — unrestricted access, to anything at all the platform has secreted away in
-DRAM.
+The solved transform is a rosetta stone: any target address in the coherent view
+maps to an alias that reaches the same DRAM in the spaghettified view. To reach
+any protected memory, take an address we can't normally touch — PSP private
+memory, SMRAM, the C6 idle-state — and run it through the transform to get its
+alias.  Then rewire the DCT with `xor dword [0xf80c2094], 0x00400000`, read or
+write the alias, and switch back with a second `xor`. The alias's path through
+the `*p` pipeline never hits a fence the platform built for the coherent view —
+unrestricted access to anything in DRAM.
 
 ![unlocking DRAM](examples/dram_unlock.gif)
 
-In the end, everything normally so carefully walled off — PSP private memory,
-SMRAM, the C6 idle-state — locked-down and inaccessible from the OS and ring-0
-and sometimes even from the CPU itself, is still sitting in the same physical
-capacitors in DRAM. But the locks and fences and walls were built around the
-coherent-view of memory, and do nothing against the spaghettified aliases that
-reach that same data.
+In the end, everything so carefully walled off — PSP private memory, SMRAM, the
+C6 idle-state, inaccessible from the OS, ring-0, sometimes the CPU itself — is
+still sitting in the same DRAM capacitors. But the locks were built around the
+coherent view of memory, and do nothing against a spaghettified alias reaching
+the same cell.
 
 Flip one bit in the final level of the `*p` pipeline, and we've unlocked
 everything.
