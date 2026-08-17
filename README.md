@@ -364,7 +364,7 @@ The solved transform is a rosetta stone: any target address in the coherent view
 maps to an alias that reaches the same DRAM in the spaghettified view. To reach
 any protected memory, take an address we can't normally touch — PSP private
 memory, SMRAM, the C6 idle-state — and run it through the transform to get its
-alias.  Then rewire the DCT with `xor dword [0xf80c2094], 0x00400000`, read or
+alias. Then rewire the DCT with `xor dword [0xf80c2094], 0x00400000`, read or
 write the alias, and switch back with a second `xor`. The alias's path through
 the `*p` pipeline never hits a fence the platform built for the coherent view —
 unrestricted access to anything in DRAM.
