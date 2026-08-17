@@ -155,7 +155,7 @@ coordinates and the barriers above never notice.
 
 But rewiring DRAM is easy. The bit above is the bank-swizzle-mode in the DCT,
 and it's just one of dozens that control the address remaps at the final layer —
-all you have to do is poke them to make everything built on top topple.  The
+all you have to do is poke them to make everything built on top topple. The
 harder part then is keeping the platform up as the entirety of system memory is
 scrambled underneath it.
 
