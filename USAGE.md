@@ -388,7 +388,7 @@ solved map.
 
 ## Fenced aliases
 
-Both `dram_dump` and `dram_poke` reach a protected cell by issuing a toggled access to its *alias* — a different address that, under the map's swizzle/bankswap flip, lands in the same DRAM cell. For that to work the alias must itself be a readable/writable, **un-fenced** address. Some maps are rank-deficient in exactly the bits that would carry a cell out of a top-of-memory carveout, so their mathematically-valid alias (the GF(2) round-trip `forward(inverse(pa)) == pa` holds) nonetheless lands **back inside the fenced carveout** — where it reaches no real data: a toggled read re-hits the fence and returns its fill (`0xffffffff`), indistinguishable from real data, and a toggled write is dropped.
+Both `dram_dump` and `dram_poke` reach a protected cell by issuing a toggled access to its *alias* — a different address that, under the map's swizzle/bankswap flip, lands in the same DRAM cell. For that to work, the alias must itself be a readable/writable, **un-fenced** address. Some maps are rank-deficient in exactly the bits that would carry a cell out of a top-of-memory carveout, so their mathematically-valid alias (the GF(2) round-trip `forward(inverse(pa)) == pa` holds) nonetheless lands **back inside the fenced carveout** — where it reaches no real data: a toggled read re-hits the fence and returns its fill (`0xffffffff`), indistinguishable from real data, and a toggled write is dropped.
 
 The shared dispatch — `pick_map_fenced` in `alias_map.h`, returning `REACH_OK` / `REACH_FENCED` / `REACH_NONE` — prefers a map whose alias escapes the fence and only falls back to a fenced alias if no map escapes, so both tools can act on the distinction:
 
